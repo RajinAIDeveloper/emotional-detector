@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emotion Detector</title>
+    <script src="{{ url_for('static', filename='mywebscript.js') }}"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f7f7f7;
+        }
+
+        .container {
+            max-width: 760px;
+            background: white;
+            padding: 24px;
+            border-radius: 10px;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 120px;
+            margin-top: 10px;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            margin-top: 12px;
+            padding: 10px 16px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        #system_response {
+            margin-top: 20px;
+            padding: 14px;
+            background: #eef3ff;
+            border-left: 4px solid #5271ff;
+            min-height: 24px;
+        }
+    </style>
+</head>
+<body>
+    <main class="container">
+        <h1>Emotion Detector</h1>
+        <p>Enter text below to detect its emotions.</p>
+
+        <label for="textToAnalyze">Text to analyze:</label>
+        <textarea id="textToAnalyze" placeholder="Type a sentence here..."></textarea>
+
+        <br>
+        <button onclick="runEmotionAnalysis()">Analyze Emotion</button>
+
+        <h2>unable to classify emotion: Invalid text! Please try again!</h2>
+
+        <div id="system_response"></div>
+    </main>
+</body>
+</html>
